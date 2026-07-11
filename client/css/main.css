@@ -1,0 +1,285 @@
+/* =====================================
+   LensLuck - Main Stylesheet
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f8f9fa;
+
+    color:#222;
+
+    line-height:1.6;
+
+}
+
+/* =======================
+   NAVBAR
+======================= */
+
+.navbar{
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.nav-link{
+
+    font-size:17px;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffc107 !important;
+
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero{
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.hero-overlay{
+
+    width:100%;
+
+    padding:120px 0;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    font-weight:800;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+}
+
+/* =======================
+   BUTTONS
+======================= */
+
+.btn{
+
+    border-radius:30px;
+
+    padding:12px 28px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* =======================
+   CARDS
+======================= */
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+}
+
+/* =======================
+   SECTION TITLES
+======================= */
+
+section h2{
+
+    font-weight:700;
+
+    margin-bottom:40px;
+
+}
+
+/* =======================
+   STATS
+======================= */
+
+section h1.display-5{
+
+    color:#d63384;
+
+    font-weight:700;
+
+}
+
+/* =======================
+   TESTIMONIALS
+======================= */
+
+.card-body p{
+
+    color:#666;
+
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+
+    margin-top:40px;
+
+}
+
+/* =======================
+   BADGES
+======================= */
+
+.badge{
+
+    font-size:14px;
+
+    padding:8px 12px;
+
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:44px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    min-height:70vh;
+
+}
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+}
+
+.card img{
+
+    height:220px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+
+    font-size:28px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.btn{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+}

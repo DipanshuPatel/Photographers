@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>LensLuck Admin Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/main.css">
+
+</head>
+<script src="js/protect.js"></script>
+<script src="js/logout.js"></script>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container">
+
+<span class="navbar-brand">
+
+📸 LensLuck Admin Dashboard
+
+</span>
+
+<a href="index.html" class="btn btn-warning">
+
+Back to Website
+
+</a>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<!-- Dashboard Cards -->
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card shadow text-center">
+
+<div class="card-body">
+
+<h1 id="photographerCount">0</h1>
+
+<h5>Photographers</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center">
+
+<div class="card-body">
+
+<h1 id="bookingCount">0</h1>
+
+<h5>Bookings</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center">
+
+<div class="card-body">
+
+<h1 id="userCount">0</h1>
+
+<h5>Users</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow text-center">
+
+<div class="card-body">
+
+<h1 id="pendingCount">0</h1>
+
+<h5>Pending</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<hr class="my-5">
+
+<!-- Photographer Management -->
+
+<h2 class="mb-3">
+
+Photographer Management
+
+</h2>
+
+<input
+id="photographerSearch"
+class="form-control mb-3"
+placeholder="Search photographer..."
+onkeyup="searchPhotographers()">
+
+<div class="table-responsive">
+
+<table class="table table-striped table-bordered">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Name</th>
+
+<th>Category</th>
+
+<th>City</th>
+
+<th>Experience</th>
+
+<th>Phone</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="photographerTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<hr class="my-5">
+
+<!-- Booking Management -->
+
+<h2 class="mb-3">
+
+Bookings
+
+</h2>
+
+<div class="table-responsive">
+
+<table class="table table-bordered">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Customer</th>
+
+<th>Photographer</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="bookingTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
