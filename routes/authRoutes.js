@@ -32,7 +32,7 @@ router.post("/signup", async (req, res) => {
         }
 
 
-        const hashedPassword = await bcrypt.hash(password, 10);
+        const hashedPassword = password;
 
 
         const user = new User({
